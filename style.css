@@ -286,7 +286,7 @@ input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="tr
 @media (max-width:560px){.page-hero{padding:64px 20px 0}.hero-nav{flex-direction:column}.hn-left{justify-content:center}}
 
 /* ===== Home hero: photo background, light theme ===== */
-.hero.hero-photo{background:linear-gradient(to bottom,rgba(235,239,248,.8) 0,rgba(235,239,248,.45) 90px,rgba(235,239,248,0) 190px),radial-gradient(ellipse 62% 58% at 50% 55%,rgba(235,239,248,.74) 0%,rgba(235,239,248,.5) 55%,rgba(235,239,248,.2) 100%),url(../images/hero-trade.webp) center 40%/cover no-repeat;color:#1b2236;margin-top:calc(-1 * var(--hh,64px));padding-top:calc(48px + var(--hh,64px));min-height:calc(100vh - 70px + var(--hh,64px))}
+.hero.hero-photo{background:linear-gradient(to bottom,rgba(235,239,248,.8) 0,rgba(235,239,248,.45) 90px,rgba(235,239,248,0) 190px),radial-gradient(ellipse 62% 58% at 50% 55%,rgba(235,239,248,.74) 0%,rgba(235,239,248,.5) 55%,rgba(235,239,248,.2) 100%),url(hero-trade.webp) center 40%/cover no-repeat;color:#1b2236;margin-top:calc(-1 * var(--hh,64px));padding-top:calc(48px + var(--hh,64px));min-height:calc(100vh - 70px + var(--hh,64px))}
 .hero-photo .badge{color:#9a6a00}
 .hero-photo h1{color:#0d2552}
 .hero-photo h1 span{color:#9a6a00}
